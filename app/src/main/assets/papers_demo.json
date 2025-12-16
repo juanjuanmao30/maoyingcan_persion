@@ -1,0 +1,117 @@
+{
+  "papers": [
+    {
+      "examType": "CET4",
+      "year": "2023-06",
+      "paperId": "cet4-202306-A",
+      "title": "CET4 2023年6月 A卷",
+      "sections": [
+        {
+          "section": "listening",
+          "questions": [
+            {
+              "questionId": "L202306A-Q1",
+              "type": "single_choice",
+              "content": "What is the man going to do?",
+              "options": ["A. Go shopping","B. Take a bus","C. Make a phone call","D. Visit his friend"],
+              "answer": "C",
+              "analysis": "对话末尾提到先给朋友打电话。",
+              "points": 1,
+              "audioUrl": "https://example.com/cet4-202306-L1.mp3",
+              "durationSec": 32
+            },
+            {
+              "questionId": "L202306A-Q2",
+              "type": "single_choice",
+              "content": "Why is the woman upset?",
+              "options": ["A. She missed the train","B. Her laptop broke","C. The meeting was canceled","D. She lost her key"],
+              "answer": "B",
+              "analysis": "原文提到电脑黑屏，急需修理。",
+              "points": 1,
+              "audioUrl": "https://example.com/cet4-202306-L2.mp3",
+              "durationSec": 28
+            }
+          ]
+        },
+        {
+          "section": "reading",
+          "questions": [
+            {
+              "questionId": "R202306A-Q1",
+              "type": "single_choice",
+              "content": "According to the passage, what is the main cause of urban heat islands?",
+              "options": ["A. Lack of parks","B. Dense buildings","C. Heavy traffic","D. High humidity"],
+              "answer": "B",
+              "analysis": "文章指出高密度建筑材料吸热导致热岛。",
+              "points": 2
+            }
+          ]
+        },
+        {
+          "section": "translation",
+          "questions": [
+            {
+              "questionId": "T202306A-Q1",
+              "type": "translation",
+              "content": "将下列句子翻译成英文：\n中国的数字经济正在深刻改变人们的生活方式。",
+              "answer": "China's digital economy is profoundly changing people's way of life.",
+              "analysis": "关键词：数字经济 digital economy；改变 change；生活方式 way of life。",
+              "points": 15
+            }
+          ]
+        },
+        {
+          "section": "writing",
+          "questions": [
+            {
+              "questionId": "W202306A-Q1",
+              "type": "writing",
+              "content": "Directions: For this part, you are allowed 30 minutes to write an essay about 'The Importance of Reading Classics'.",
+              "answer": "评分要点：扣题、结构完整、词汇多样、语法准确。",
+              "sample": "Reading classics broadens our horizons...",
+              "analysis": "结构建议：开头点题；中段论述三点；结尾升华。",
+              "points": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "examType": "CET6",
+      "year": "2023-12",
+      "paperId": "cet6-202312-A",
+      "title": "CET6 2023年12月 A卷",
+      "sections": [
+        {
+          "section": "listening",
+          "questions": [
+            {
+              "questionId": "L202312A-Q1",
+              "type": "single_choice",
+              "content": "What does the speaker suggest to reduce stress?",
+              "options": ["A. Running daily","B. Listening to music","C. Drinking more coffee","D. Sleeping late"],
+              "answer": "B",
+              "analysis": "录音提到听音乐能快速放松。",
+              "points": 1,
+              "audioUrl": "https://example.com/cet6-202312-L1.mp3",
+              "durationSec": 30
+            }
+          ]
+        },
+        {
+          "section": "translation",
+          "questions": [
+            {
+              "questionId": "T202312A-Q1",
+              "type": "translation",
+              "content": "翻译：越来越多的年轻人开始选择低碳出行。",
+              "answer": "More and more young people are choosing low-carbon travel.",
+              "analysis": "关键词：低碳出行 low-carbon travel。",
+              "points": 15
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- 将模块背景设为白色，保证在各种主题下为白色块，提高对比度 -->
+    <solid android:color="@color/white" />
+    <corners android:radius="12dp" />
+</shape>
+
