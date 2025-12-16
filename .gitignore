@@ -13,3 +13,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+/app/build/
+/backend/build/
+/temp_classes/
+/temp_aar_contents/
+/build_output.txt
+/debug-compile.log
