@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/start_category_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="起始分类ID"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/end_category_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="结束分类ID"
+        android:inputType="number"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/delta_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="调整金额（角）"
+        android:inputType="numberSigned"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

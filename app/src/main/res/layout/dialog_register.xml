@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/reg_id_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="学号"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/reg_name_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="姓名"
+        android:layout_marginTop="8dp"
+        android:inputType="textPersonName" />
+
+    <EditText
+        android:id="@+id/reg_pwd_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="密码"
+        android:layout_marginTop="8dp"
+        android:inputType="textPassword" />
+
+    <EditText
+        android:id="@+id/reg_pwd_confirm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="确认密码"
+        android:layout_marginTop="8dp"
+        android:inputType="textPassword" />
+
+</LinearLayout>
