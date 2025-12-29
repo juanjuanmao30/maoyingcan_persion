@@ -1,0 +1,29 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Main",
+    "pages/StudyPlan",
+    "pages/AddStudyPlan",
+    "pages/PersonalizedPlanSetup",
+    "pages/StudySession",
+    "pages/Report",
+    "pages/DailyTask",
+    "pages/DailySentence",
+    "pages/ConversationPlanner",
+    "pages/ExamPractice",
+    "pages/MockExam",
+    "pages/RealExamSelect",
+    "pages/RealExamPlayer",
+    "pages/SectionPracticeList",
+    "pages/WrongQuestion",
+    "pages/DeepSeekChat",
+    "pages/TextTranslation",
+    "pages/CameraTranslation",
+    "pages/Login",
+    "pages/Register",
+    "pages/Profile",
+    "pages/EditProfile",
+    "pages/Settings",
+    "pages/More"
+  ]
+}
